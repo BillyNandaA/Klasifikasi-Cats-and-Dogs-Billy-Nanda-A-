@@ -1,0 +1,4 @@
+Model,Akurasi Train,Akurasi Validasi,Selisih (Train - Val)
+ANN,0.6945,0.6571,0.0374
+CNN tunggal,0.6873,0.7714,-0.0842
+Ensemble 3 CNN,0.84,0.7714,0.0686
